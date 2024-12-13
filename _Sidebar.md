@@ -1,7 +1,7 @@
 # [Home](Home)
 
 
-## [Instalaciones](Instalaciones)
+1. [Instalaciones](Instalaciones)
 
 
 ### Footer
